@@ -1,0 +1,50 @@
+# ==============================================================================
+# LogiGuard - Enterprise Fleet Operations & Anomaly Detection Platform
+# ==============================================================================
+
+# --- Python Bytecode & Caches ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Virtual Environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Secrets, Credentials & SSH Keys ---
+.env
+.env.*
+*.pem
+*.key
+*.ppk
+*.pub
+id_rsa*
+id_ed25519*
+*credentials*
+*secrets*
+
+# --- Temporary Files, Logs & Backups ---
+*.log
+*.tmp
+*.bak
+*.db.bak
+*.sqlite.bak
+backup/
+.DS_Store
+Thumbs.db
+
+# --- Raw Multi-GB Datasets & Large Generated Outputs ---
+datasets/
+processed data/
+*.7z
+*.zip
+*.tar.gz
+*.xlsx
+
+# --- IDE / Editor Settings ---
+.vscode/
+.idea/
